@@ -6,7 +6,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGE_NAME: rdjazouli/comfyui-handler
+  IMAGE_NAME: rdjazoul/comfyui-handler
 
 jobs:
   build-and-push:
